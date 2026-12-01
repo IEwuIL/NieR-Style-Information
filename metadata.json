@@ -1,0 +1,6 @@
+{
+  "name": "YoRHa 档案室 — 尼尔风格人物档案与简历生成器",
+  "description": "可自由编辑、实时预览并导出 PDF 的《尼尔：机械纪元》战术终端风格人物资料库与个人简历生成器。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

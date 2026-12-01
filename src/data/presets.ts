@@ -1,0 +1,272 @@
+import { DossierProfile } from '../types/dossier';
+
+export const BUILTIN_PORTRAITS = [
+  {
+    id: 'creator',
+    label: '现代人像（简历推荐）',
+    url: '/src/assets/images/portrait_creator_avatar_1796093831349.jpg',
+  },
+  {
+    id: '2b',
+    label: '战斗型人造人（2B 风格）',
+    url: '/src/assets/images/portrait_unit_2b_1796093831616.jpg',
+  },
+  {
+    id: '9s',
+    label: '侦查型人造人（9S 风格）',
+    url: '/src/assets/images/portrait_unit_9s_1796093832300.jpg',
+  },
+];
+
+export const PRESET_DOSSIERS: DossierProfile[] = [
+  {
+    id: 'dossier-resume-creator',
+    category: 'resume',
+    unitId: 'UNIT-07 / DEV',
+    name: '林深',
+    role: '高级前端架构师 & 交互体验设计师',
+    affiliation: '独立工作室 · 前沿交互实验室',
+    availability: '可接受全职 / 远程顾问合作',
+    location: '上海 · 远程协作',
+    email: 'linshen.dev@example.com',
+    website: 'github.com/linshen-archive',
+    motto: '以极简克制的几何秩序，构建具备温度与生命力的数字界面。',
+    portraitUrl: '/src/assets/images/portrait_creator_avatar_1796093831349.jpg',
+    applyMonochromeFilter: false,
+    bio: '拥有六年 Web 应用架构与视觉系统搭建经验，专注于高性能前端工程、设计系统落地以及 WebGL/Canvas 数据可视化。习惯从产品结构与排版数学出发，在保证极端可访问性与流畅交互响应的前提下，赋予产品高度辨识度的审美质感。',
+    attributes: [
+      { id: 'attr-1', label: '前端工程架构', value: 94 },
+      { id: 'attr-2', label: 'UI / 交互系统设计', value: 89 },
+      { id: 'attr-3', label: '图形与动效性能', value: 84 },
+      { id: 'attr-4', label: '跨团队技术领导', value: 88 },
+    ],
+    chips: [
+      { id: 'chip-1', name: 'TypeScript / React', group: '核心语言与框架', cost: 6, level: '精通' },
+      { id: 'chip-2', name: 'Tailwind CSS / Design Tokens', group: '样式系统', cost: 5, level: '精通' },
+      { id: 'chip-3', name: 'Node.js / Next.js', group: '全栈运行时', cost: 5, level: '熟练' },
+      { id: 'chip-4', name: 'WebGL / Three.js', group: '图形渲染', cost: 4, level: '熟练' },
+      { id: 'chip-5', name: 'Vite / CI-CD 性能优化', group: '工程化', cost: 4, level: '熟练' },
+      { id: 'chip-6', name: 'Figma 设计系统同步', group: '协作工具', cost: 3, level: '熟练' },
+    ],
+    records: [
+      {
+        id: 'rec-1',
+        period: '2023.04 — 至今',
+        organization: '深空交互实验室',
+        role: '首席前端架构师',
+        summary: '主导设计并重构跨端可视化工作台，建立统一 Design Token 体系，使核心编辑器首屏渲染耗时降低 48%，支持 50+ 研发成员并行开发。',
+      },
+      {
+        id: 'rec-2',
+        period: '2020.07 — 2023.03',
+        organization: '星环数字科技',
+        role: '资深交互开发工程师',
+        summary: '负责实时协作画布与多维数据表格核心模块，采用虚拟滚动与增量渲染机制，实现万级节点在 60fps 下稳定拖拽与缩放。',
+      },
+      {
+        id: 'rec-3',
+        period: '2016.09 — 2020.06',
+        organization: '同济大学 · 数字媒体技术',
+        role: '工学学士',
+        summary: '主修计算机图形学、人机交互原理与软件工程，毕业设计获年度优秀交互作品提名。',
+      },
+    ],
+    works: [
+      {
+        id: 'work-1',
+        title: 'Monolith 设计系统',
+        category: '企业级 UI 组件库',
+        year: '2024',
+        link: 'https://example.com/monolith',
+        description: '从零构建的无障碍桌面端组件规范与令牌引擎，覆盖 38 个基础与复合组件，完整支持键盘导航与印刷级排版。',
+      },
+      {
+        id: 'work-2',
+        title: 'Pulse 时序遥测工作台',
+        category: '数据可视化应用',
+        year: '2023',
+        link: 'https://example.com/pulse',
+        description: '面向分布式系统的低延迟前端监控面板，基于 Canvas 分层绘制百万级时间序列采样点。',
+      },
+    ],
+    updatedAt: '2026-11-30',
+  },
+  {
+    id: 'dossier-yorha-2b',
+    category: 'character',
+    unitId: 'YoRHa No.2 Type B',
+    name: '2B',
+    role: '寄叶部队泛用战斗型人造人',
+    affiliation: '轨道基地 Bunker · 第十三卫星轨道基地',
+    availability: '现役部署中 · 地面战线',
+    location: '废墟都市 / 地堡轨道',
+    email: 'bunker-relay://unit-02b',
+    website: 'Pod 042 战术链路',
+    motto: '情感是被禁止的。我们的职责是完成赋予我们的任务。',
+    portraitUrl: '/src/assets/images/portrait_unit_2b_1796093831616.jpg',
+    applyMonochromeFilter: false,
+    bio: '隶属于自动步兵人形「寄叶」部队的战斗型单位。具备极高强度的近战斩击精度与复杂地形机动能力，擅长以多武器连携快速压制高威胁机械生命体。行动冷静克制，通常与侦查型单位 9S 协同执行地表调查任务。',
+    attributes: [
+      { id: 'attr-2b-1', label: '近战剑术输出', value: 97 },
+      { id: 'attr-2b-2', label: '战术回避机动', value: 93 },
+      { id: 'attr-2b-3', label: 'Pod 远程火力协同', value: 85 },
+      { id: 'attr-2b-4', label: '黑盒抗干扰耐受', value: 90 },
+    ],
+    chips: [
+      { id: 'chip-2b-1', name: '白之契约 / 纯白约誓', group: '近战武装', cost: 6, level: 'Lv.4' },
+      { id: 'chip-2b-2', name: '超频回避 (Overclock)', group: '系统芯片', cost: 5, level: 'Lv.6' },
+      { id: 'chip-2b-3', name: '反击芯片 (Counter)', group: '防御芯片', cost: 4, level: 'Lv.4' },
+      { id: 'chip-2b-4', name: '击杀回复 (Deadly Heal)', group: '恢复芯片', cost: 4, level: 'Lv.5' },
+    ],
+    records: [
+      {
+        id: 'rec-2b-1',
+        period: '11945.03 — 现今',
+        organization: '第 243 次降下作战先遣队',
+        role: '近战突击主力',
+        summary: '突破防空火力网并在废弃工厂区击破超大型歌利亚级机械生命体，随后接管地表废墟都市常态化巡逻任务。',
+      },
+      {
+        id: 'rec-2b-2',
+        period: '11945.04',
+        organization: '水没都市联合支援任务',
+        role: '地面防卫作战单位',
+        summary: '配合航空部队与 Pod 042 压制海上超大型机械集群，保障抗争军补给线安全。',
+      },
+    ],
+    works: [
+      {
+        id: 'work-2b-1',
+        title: '白之契约 · 小型剑',
+        category: '标准近战武装',
+        year: 'Lv.4',
+        link: '',
+        description: '寄叶部队配发制式白刃，重心轻盈，挥砍衔接几乎无硬直，适合高速连续斩击。',
+      },
+      {
+        id: 'work-2b-2',
+        title: '白之约定 · 大型剑',
+        category: '重型破甲武装',
+        year: 'Lv.4',
+        link: '',
+        description: '高重量长柄太刀，用于破除重装甲机械体防御并执行大范围横扫压制。',
+      },
+    ],
+    updatedAt: '11945-05-12',
+  },
+  {
+    id: 'dossier-yorha-9s',
+    category: 'character',
+    unitId: 'YoRHa No.9 Type S',
+    name: '9S',
+    role: '寄叶部队侦查与电子侵入型人造人',
+    affiliation: '轨道基地 Bunker · 情报侦查科',
+    availability: '协同侦查任务执行中',
+    location: '废墟都市 / 塔内部数据层',
+    email: 'bunker-relay://unit-09s',
+    website: 'Pod 153 情报网络',
+    motto: '越是接近真相，系统的边界就越清晰——也越让人无法移开视线。',
+    portraitUrl: '/src/assets/images/portrait_unit_9s_1796093832300.jpg',
+    applyMonochromeFilter: false,
+    bio: '特化于信息收集、网络侵入与战场侦测的 S 型人造人。虽然正面重火力输出不及专精战斗的 B 型单位，但凭借极其精密的电子战能力，能在瞬息之间夺取敌方机械网络控制权并完成档案解密。',
+    attributes: [
+      { id: 'attr-9s-1', label: '电子侵入与解密', value: 99 },
+      { id: 'attr-9s-2', label: '情报分析与检索', value: 95 },
+      { id: 'attr-9s-3', label: '单手剑战术牵制', value: 78 },
+      { id: 'attr-9s-4', label: 'Pod 协同调度', value: 92 },
+    ],
+    chips: [
+      { id: 'chip-9s-1', name: '黑之誓约 · 小型剑', group: '近战武装', cost: 5, level: 'Lv.4' },
+      { id: 'chip-9s-2', name: '远程侵入协议 (Hacking)', group: '专属模组', cost: 7, level: 'MAX' },
+      { id: 'chip-9s-3', name: '物品自动扫描', group: '辅助芯片', cost: 3, level: 'Lv.3' },
+      { id: 'chip-9s-4', name: 'HUD 敌情显示', group: 'OS 系统', cost: 2, level: '常驻' },
+    ],
+    records: [
+      {
+        id: 'rec-9s-1',
+        period: '11945.03 — 现今',
+        organization: '地表前置侦查单元',
+        role: '主情报与电子战专员',
+        summary: '完成旧人类服务器残片、机械网络节点及森林王国加密档案的多层逆向解析与同步上传。',
+      },
+      {
+        id: 'rec-9s-2',
+        period: '11945.04',
+        organization: '卫星轨道基地数据维护',
+        role: '内存自检与黑盒校准',
+        summary: '协助 2B 完成战斗数据备份，并在多次断联环境下完成独立局部网络重构。',
+      },
+    ],
+    works: [
+      {
+        id: 'work-9s-1',
+        title: 'Pod 153 战术辅助模块',
+        category: '随行侦查单元',
+        year: '常驻',
+        link: '',
+        description: '搭载激光束与加密信道解译程序的标准辅助机，负责远程火力掩护与地图测绘。',
+      },
+      {
+        id: 'work-9s-2',
+        title: '旧人类历史档案汇编',
+        category: '机密检索记录',
+        year: '已归档',
+        link: '',
+        description: '从地表遗址和服务器残余扇区中恢复的文明文献、声学记录与技术白皮书。',
+      },
+    ],
+    updatedAt: '11945-05-12',
+  },
+];
+
+export function createBlankDossier(): DossierProfile {
+  const now = new Date();
+  const dateStr = now.toISOString().slice(0, 10);
+  const randomSuffix = Math.floor(10 + Math.random() * 89);
+
+  return {
+    id: `dossier-${Date.now()}`,
+    category: 'resume',
+    unitId: `UNIT-${randomSuffix}`,
+    name: '未命名档案',
+    role: '职位头衔 / 身份定位',
+    affiliation: '所属团队 / 组织机构',
+    availability: '可联系 / 在职状态',
+    location: '所在城市',
+    email: 'yourname@example.com',
+    website: '',
+    motto: '在这里写下你的个人信条、职业宣言或角色台词。',
+    portraitUrl: BUILTIN_PORTRAITS[0].url,
+    applyMonochromeFilter: true,
+    bio: '在此输入你的个人简介、核心经历概述或角色背景设定。右侧预览区域会实时同步呈现你的修改。',
+    attributes: [
+      { id: `attr-${Date.now()}-1`, label: '核心专业能力', value: 85 },
+      { id: `attr-${Date.now()}-2`, label: '工程与执行力', value: 80 },
+      { id: `attr-${Date.now()}-3`, label: '系统思考与沟通', value: 88 },
+    ],
+    chips: [
+      { id: `chip-${Date.now()}-1`, name: '核心技能 01', group: '技术栈', cost: 5, level: '精通' },
+      { id: `chip-${Date.now()}-2`, name: '核心技能 02', group: '工具链', cost: 4, level: '熟练' },
+    ],
+    records: [
+      {
+        id: `rec-${Date.now()}-1`,
+        period: '2024.01 — 至今',
+        organization: '示例组织名称',
+        role: '担任职位',
+        summary: '描述你在该阶段的主要职责、关键产出与可量化成果。',
+      },
+    ],
+    works: [
+      {
+        id: `work-${Date.now()}-1`,
+        title: '代表项目名称',
+        category: '项目类型',
+        year: String(now.getFullYear()),
+        link: '',
+        description: '简要介绍项目背景、你的角色以及最终达成的效果。',
+      },
+    ],
+    updatedAt: dateStr,
+  };
+}
